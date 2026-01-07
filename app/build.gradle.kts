@@ -69,6 +69,8 @@ dependencies {
 
     api(libs.material.icons.extended)
 
+    implementation(libs.coil.compose)
+
     implementation(project(":data"))
     implementation(project(":domain"))
 }

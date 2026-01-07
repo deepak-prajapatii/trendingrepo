@@ -12,5 +12,5 @@ interface GitHubApi {
         @Query("sort") sort: String,
         @Query("order") order: String,
         @Query("per_page") perPage: Int
-    ): Response<List<RepoDto>>
+    ): Response<RepoDto>
 }

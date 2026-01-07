@@ -10,5 +10,5 @@ interface GithubRepository {
         sort: String,
         order: String,
         perPage: Int
-    ): Flow<Either<List<Repo>>>
+    ): Flow<Either<Repo>>
 }

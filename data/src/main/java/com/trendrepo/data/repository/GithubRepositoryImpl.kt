@@ -1,7 +1,6 @@
 package com.trendrepo.data.repository
 
 import com.trendrepo.data.remote.mappers.toDomain
-import com.trendrepo.data.remote.responsebody.RepoDto
 import com.trendrepo.data.remote.service.GitHubApi
 import com.trenrepo.domain.common.Either
 import com.trenrepo.domain.entity.Repo
@@ -16,7 +15,7 @@ class GithubRepositoryImpl @Inject constructor(
 
     override fun getTrendingRepositories(
         query: String, sort: String, order: String, perPage: Int
-    ): Flow<Either<List<Repo>>> {
+    ): Flow<Either<Repo>> {
         return flow {
             val response = safeApiCall {
                 gitHubApi.getTrendingRepositories(
