@@ -6,5 +6,7 @@ import com.trenrepo.domain.entity.RepoDetails
 
 data class RepositoryState(
     val isLoading: Boolean = false,
-    val repos: List<RepoDetails> = emptyList()
-): UIState
+    val query: String = "",
+    val repos: List<RepoDetails> = emptyList(),
+    val hasSearched: Boolean = false
+) : UIState

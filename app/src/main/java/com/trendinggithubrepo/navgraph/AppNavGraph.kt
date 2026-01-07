@@ -8,6 +8,7 @@ import androidx.navigation.NavHost
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.trendinggithubrepo.repositorylist.RepositoryScreen
 import com.trendinggithubrepo.screens.Screen
 import com.trendinggithubrepo.ui.theme.Surface
 
@@ -25,7 +26,7 @@ fun AppNavGraph() {
             startDestination = Screen.TrendingRepos.route,
         ) {
             composable(Screen.TrendingRepos.route) {
-
+                RepositoryScreen()
             }
         }
     }

@@ -21,7 +21,5 @@ abstract class BaseViewModel<STATE : UIState, EVENT : UIEvent>(initialSTATE: STA
         _event.tryEmit(uiEvent)
     }
 
-    // uievent can be write later
-
     protected fun updateState(update: (old: STATE) -> STATE): STATE = _state.updateAndGet(update)
 }
