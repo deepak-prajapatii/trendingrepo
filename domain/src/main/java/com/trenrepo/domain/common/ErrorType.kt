@@ -1,4 +1,10 @@
 package com.trenrepo.domain.common
 
-class ErrorType {
+enum class ErrorType {
+    API_ERROR,
+    NETWORK_ERROR,
+    TIMEOUT_ERROR,
+    HTTP_ERROR,
+    EMPTY_DATA,
+    UNKNOWN
 }
