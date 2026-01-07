@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "TrendingGithubRepo"
 include(":app")
- 
+include(":domain")
+include(":data")
